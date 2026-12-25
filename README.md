@@ -17,3 +17,7 @@ List all 60 thresholds in a spec into a contract table, mark each have-value/bla
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=full-introduction-contract-audit).
